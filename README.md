@@ -155,6 +155,9 @@ python3 web/tools/build_catalog.py
 - 349곡 모두 Jamendo에서 수집한 실제 음원입니다(`web/data/catalog.json`). 수집 과정은 [music data/README_api.md](music%20data/README_api.md)에 있습니다.
 - 곡마다 대표 장르를 하나만 정합니다. 태그 순서에서 처음 나오는 장르를 쓰고, "기타" 그룹 태그는 건너뜁니다. 태그가 없으면 "기타"입니다.
 
+## 타 팀원 및 기여
+- **황규현 (@hkyuhyun)** — KKBox 청취 데이터에서 추천 다양성에 관한 가설을 검증하고, 재청취 예측 모델과 다양성 보정 실험을 설계·수행했습니다. 곡 인기도와 청취 이력을 바탕으로 추천 순위를 조정한 뒤, 재청취 예측 성능과 새로운 아티스트·장르의 노출이 어떻게 달라지는지 비교했습니다.
+
 ## 관련 문서
 
 - [web/README.md](web/README.md): 웹 앱 구조와 동작
